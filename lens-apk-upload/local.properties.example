@@ -1,0 +1,4 @@
+﻿# 复制成 local.properties，把路径改成你自己的 Android SDK 目录
+# Windows 例：sdk.dir=C\:\\Users\\你的用户名\\AppData\\Local\\Android\\Sdk
+# macOS  例：sdk.dir=/Users/你的用户名/Library/Android/sdk
+sdk.dir=C\:\\Users\\你的用户名\\AppData\\Local\\Android\\Sdk
